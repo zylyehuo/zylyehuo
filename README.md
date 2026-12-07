@@ -14,7 +14,7 @@
 
 **:) Hoping to do some meaningful research!**                                                                                                                                                                        
 **:) Looking forward to communicating with everyone!**          
-(My WeChat: zylyehuo, My Email: zyl_0606@163.com, My rednote: 42891122102)
+(My WeChat: zylyehuo, My Email: zyl_0606@163.com, My rednote: zylyehuo)
 
 **My subject:**<br>
 💡 Online / Classical Navigation Methods: **path search**, **path optimization**, **path tracking**, etc.<br>
