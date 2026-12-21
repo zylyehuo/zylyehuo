@@ -17,9 +17,9 @@
 (My WeChat: zylyehuo, My Email: zyl_0606@163.com, My rednote: zylyehuo)
 
 **My subject:**<br>
-💡 Online / Classical Navigation Methods: **path search**, **path optimization**, **path tracking**, etc.<br>
+💡 Online / Classical Navigation Methods: **path/trajectory search**, **path/trajectory optimization**, **path/trajectory tracking**, etc.<br>
 💡 Teach-and-Repeat Navigation: **vision-based teach-and-repeat** (VTR), **multi-sensor fusion teach-and-repeat**, etc.<br>
-💡 Learning-based Navigation Methods: **vision-language navigation** (VLN), **world models**, etc.<br>
+💡 Learning-based Navigation Methods: **end-to-end navigation**， **vision-language navigation** (VLN), **world models**, etc.<br>
 <!--
 **My subject:** 
 xxx: **x** (x), **x** (xx) and **x** (xxx)   
