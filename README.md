@@ -1,13 +1,13 @@
 ### Hi 👋 I am Yiliang Zhou
 <img align="right" width="175" src="https://faculty.neu.edu.cn/_resource/fileshow/yA3uUja6fyq2" />
 
-（USST → NEU-REAL）
+（USST ➩ NEU-REAL ➩ SJTU(RA) ）
 <!--
  <img align="right" src="https://github-readme-stats.vercel.app/api username=YiliangZhou&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=ffffff&hide_title=true" /> 
 -->
 ---
 
-🌱 I am a master at the Faculty of Robot Science and Engineering, Northeastern University (NEU), supervised by Prof. [Zheng Fang](http://faculty.neu.edu.cn/fangzheng/zh_CN/index/55328/list/index.htm)             
+🌱 I am a master at the Faculty of Robot Science and Engineering, Northeastern University (NEU), supervised by Prof. [Zheng Fang](http://faculty.neu.edu.cn/fangzheng/zh_CN/index/55328/list/index.htm) Currently, I am a research assistant at the Global Institute of Future Technology (GIFT), Shanghai Jiao Tong University (SJTU), under the supervision of Associate Prof. [Tong Qin](https://qintong.xyz/).            
 🤔 Focus on Robotics and Navigation. Still exploring...    
 😄 Like programming and bodybuilding  
 ✨ I’m currently learning everything... 
