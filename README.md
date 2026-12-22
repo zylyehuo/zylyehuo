@@ -1,5 +1,5 @@
 ### Hi 👋 I am Yiliang Zhou
-<img align="right" width="175" src="https://faculty.neu.edu.cn/_resource/fileshow/yA3uUja6fyq2" />
+<img align="right" width="175" src="./avatar.jpg" />
 
 （USST ➩ NEU-REAL ➩ SJTU(RA) ）
 <!--
