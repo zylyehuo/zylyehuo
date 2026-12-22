@@ -8,14 +8,14 @@
 ---
 
 🌱 Currently, I am a master's student at the Faculty of Robot Science and Engineering, Northeastern University (NEU), supervised by Prof. [Zheng Fang](http://faculty.neu.edu.cn/fangzheng/zh_CN/index/55328/list/index.htm).<br>
-🌱 Additionally, I am a research assistant at the Global Institute of Future Technology (GIFT), Shanghai Jiao Tong University (SJTU), supervised by Assoc. Prof. [Tong Qin](https://qintong.xyz/).      
+🌱 Additionally, I am a research assistant at the Global Institute of Future Technology (GIFT), Shanghai Jiao Tong University (SJTU), supervised by Assoc. Prof. [Tong Qin](https://qintong.xyz/).<br>      
 🤔 Focus on Robotics and Navigation. Still exploring...    
 😄 Like programming and bodybuilding  
 ✨ I’m currently learning everything... 
 
 **:) Hoping to do some meaningful research!**                                                                                                                                                                        
 **:) Looking forward to communicating with everyone!**          
-(My WeChat: zylyehuo, My Email: zyl_0606@163.com, My rednote: zylyehuo)
+(💬 My WeChat: zylyehuo, My Email: zyl_0606@163.com, My rednote: zylyehuo)
 
 **My subject:**<br>
 💡 Online / Classical Navigation Methods: **path/trajectory search**, **path/trajectory optimization**, **path/trajectory tracking**, etc.<br>
@@ -38,7 +38,7 @@ xxx: **x** (x), **x** (xx) and **x** (xxx)
 2. Zhuo Wang*, **Yiliang Zhou**, Fei Xiong, Jun Xiao, Rong Lu, Feilong Han, "Visual Encoding Method for MR Interface Operation Process Prompts Supporting Blind Area Assembly," 2024 IEEE 2nd International Conference on Control, Electronics and Computer Technology (ICCECT), 2024. [[Paper](https://ieeexplore.ieee.org/abstract/document/10546058/)]
 3. Zhuo Wang*, Xiangyu Zhang, Liang Li, **Yiliang Zhou**, Zexin Lu, Yuwei Dai, Chaoqian Liu, Zekun Su, Xiaoliang Bai, Mark Billinghurst, Evaluating visual encoding quality of a mixed reality user interface for human–machine co-assembly in complex operational terrain [J]. Advanced Engineering Informatics, 2023. [[Paper](https://www.sciencedirect.com/science/article/abs/pii/S1474034623002999)]
 <!--
-4. [[Paper]()] [[Code]()]
+4. [[Paper]()] [[Code]()][[Video]()]
 -->
 </details>
 
