@@ -1,4 +1,4 @@
-### Hi 👋 I am Yiliang Zhou
+### Hi 👋 I am [Yiliang Zhou](https://github.com/zylyehuo)
 <img align="right" height="300" src="./avatar.jpg" />
 
 🔭 USST ➩ NEU-REAL ➩ SJTU(RA)
