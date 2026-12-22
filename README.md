@@ -1,5 +1,5 @@
 ### Hi 👋 I am Yiliang Zhou
-<img align="right" width="175" src="./avatar.jpg" />
+<img align="right" width="256" src="./avatar.jpg" />
 
 （USST ➩ NEU-REAL ➩ SJTU(RA) ）
 <!--
