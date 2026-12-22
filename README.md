@@ -7,9 +7,8 @@
 -->
 ---
 
-🌱 I am a master at the Faculty of Robot Science and Engineering, Northeastern University (NEU), supervised by Prof. [Zheng Fang](http://faculty.neu.edu.cn/fangzheng/zh_CN/index/55328/list/index.htm).
-
-🌱 Currently, I am a research assistant at the Global Institute of Future Technology (GIFT), Shanghai Jiao Tong University (SJTU), under the supervision of Associate Prof. [Tong Qin](https://qintong.xyz/).            
+🌱 I am a master at the Faculty of Robot Science and Engineering, Northeastern University (NEU), supervised by Prof. [Zheng Fang](http://faculty.neu.edu.cn/fangzheng/zh_CN/index/55328/list/index.htm).<br>
+🌱 Currently, I am a research assistant at the Global Institute of Future Technology (GIFT), Shanghai Jiao Tong University (SJTU), under the supervision of Associate Prof. [Tong Qin](https://qintong.xyz/). <br>         
 🤔 Focus on Robotics and Navigation. Still exploring...    
 😄 Like programming and bodybuilding  
 ✨ I’m currently learning everything... 
