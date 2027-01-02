@@ -15,7 +15,7 @@
 
 **:) Hoping to do some meaningful research!**                                                                                                                                                                        
 **:) Looking forward to communicating with everyone!**          
-（💬 My WeChat: zylyehuo, My Email: zyl_0606@163.com, My rednote: zylyehuo）
+（💬 My WeChat: zylyehuo, My Email: zyl_0606@163.com, My rednote: [zylyehuo](https://www.xiaohongshu.com/user/profile/66873ed20000000003033fb0?xsec_token=ABWEsXIQg3fGUwGpbcvsSOi-P6yc-rDG-wODOcMLxSjz0%3D&xsec_source=pc_search)）
 
 **My subject:**<br>
 💡 Online / Classical Navigation Methods: **path/trajectory search**, **path/trajectory optimization**, **path/trajectory tracking**, etc.<br>
